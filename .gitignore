@@ -1,0 +1,13 @@
+model/
+otherAttempts/training/vtu_solver_rgb.h5
+otherAttempts/training/vtu_single_char_solver.h5
+backup/
+build/
+clean_env/
+dist/
+venv/
+vtu_build_env/
+VTU_Results/
+__pycache__/
+*.pth
+*.h5

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "app.py", line 33, in initialize_ocr
+    reader = easyocr.Reader(
+        ['en'],
+    ...<2 lines>...
+        download_enabled=False
+    )
+  File "easyocr\easyocr.py", line 92, in __init__
+    detector_path = self.getDetectorPath(detect_network)
+  File "easyocr\easyocr.py", line 250, in getDetectorPath
+    raise FileNotFoundError("Missing %s and downloads disabled" % detector_path)
+FileNotFoundError: Missing C:\Users\Chapt\OneDrive\Desktop\getVTUResults\dist\app\_internal\model\craft_mlt_25k.pth and downloads disabled
